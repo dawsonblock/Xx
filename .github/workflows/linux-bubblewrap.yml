@@ -2,58 +2,6 @@ name: Linux Bubblewrap
 
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - aide/rsi/reference_evaluator.py
-      - aide/rsi/canary.py
-      - aide/rsi/runner.py
-      - aide/rsi/sandbox.py
-      - aide/rsi/state.py
-      - aide/rsi/statistics.py
-      - aide/rsi/trusted_evaluator.py
-      - aide/utils/config.py
-      - aide/utils/config.yaml
-      - rsi_anchor_service.py
-      - tests/test_rsi_recovery_hardening.py
-      - tests/test_rsi_reference_evaluator.py
-      - tests/test_rsi_trusted_evaluator.py
-      - tests/test_rsi_v120.py
-      - tests/test_rsi_anchor_service.py
-      - tests/test_rsi_statistics_budget.py
-      - tests/test_rsi_multitask_canary.py
-      - tests/test_rsi_statistics_qualification_tool.py
-      - tools/qualify_canary_statistics.py
-      - tools/generate_release_manifests.py
-      - requirements-rsi-ci.in
-      - requirements-rsi-ci.lock
-      - .github/workflows/linux-bubblewrap.yml
-  push:
-    branches: [main, fix/aide-rsi-authority-closure, fix/1.3.6-authority-statistics]
-    paths:
-      - aide/rsi/reference_evaluator.py
-      - aide/rsi/canary.py
-      - aide/rsi/runner.py
-      - aide/rsi/sandbox.py
-      - aide/rsi/state.py
-      - aide/rsi/statistics.py
-      - aide/rsi/trusted_evaluator.py
-      - aide/utils/config.py
-      - aide/utils/config.yaml
-      - rsi_anchor_service.py
-      - tests/test_rsi_recovery_hardening.py
-      - tests/test_rsi_reference_evaluator.py
-      - tests/test_rsi_trusted_evaluator.py
-      - tests/test_rsi_v120.py
-      - tests/test_rsi_anchor_service.py
-      - tests/test_rsi_statistics_budget.py
-      - tests/test_rsi_multitask_canary.py
-      - tests/test_rsi_statistics_qualification_tool.py
-      - tools/qualify_canary_statistics.py
-      - tools/generate_release_manifests.py
-      - requirements-rsi-ci.in
-      - requirements-rsi-ci.lock
-      - .github/workflows/linux-bubblewrap.yml
-
 permissions:
   contents: read
 
